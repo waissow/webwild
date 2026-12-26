@@ -2,7 +2,7 @@
 
 <h1 align="center">Web Wild — sites e programação para negócio local</h1>
 
-<p align="center"><strong>Seu negócio fora da dependência só do Instagram: site rápido, bonito no celular e com caminho direto pro cliente chamar.</strong></p>
+<p align="center"><strong>Seu negócio fora da dependência só do Instagram: site rápido, bonito no celular e com caminho direto pro cliente chamar.</strong><br>Criadora da <strong>Ágile by Web Wild</strong> (nexcrm.cloud) — agendamento + CRM para lojas de veículos · Caxias/MA.</p>
 
 <p align="center">
 <a href="https://webwild.com.br"><img src="https://img.shields.io/badge/site-webwild.com.br-111111?style=for-the-badge" alt="Site"></a>
@@ -20,7 +20,7 @@ Eu sou o **Walysson Lima**, de Caxias/MA, estudante de Engenharia de IA & Quími
 
 A Web Wild resolve isso do jeito simples: um site seu, rápido, que abre bem no celular de qualquer cliente, mostra o que você vende, quanto custa e coloca o botão de chamar na frente dele. Sem mensalidade de plataforma, sem template genérico igual ao do concorrente.
 
-Também construí a [Ágile](https://nexcrm.cloud), sistema de agendamento + CRM para lojas de veículos — é o tipo de sistema que eu sei fazer quando o cliente precisa de mais que um site.
+Também construí a [Ágile by Web Wild](https://nexcrm.cloud), sistema de agendamento + CRM para lojas de veículos — é o tipo de sistema que eu sei fazer quando o cliente precisa de mais que um site.
 
 ## O site, na ordem em que o visitante vê
 
@@ -50,7 +50,7 @@ Três passos numerados, sem letra miúda: conversa, construção e entrega.
 ![Serviços e preços](prints/05-site.jpg)
 
 ### 6. Novidades, FAQ e chamada final
-O que estamos construindo (incluindo a Ágile), dúvidas frequentes respondidas e chamada direta pra DM.
+O que estamos construindo (incluindo a Ágile by Web Wild), dúvidas frequentes respondidas e chamada direta pra DM.
 
 ![Novidades e FAQ](prints/06-site.jpg)
 
@@ -61,7 +61,7 @@ O que estamos construindo (incluindo a Ágile), dúvidas frequentes respondidas 
 | Site institucional | Negócio local, profissional liberal | Página completa: serviços, fotos, localização, contato direto |
 | Catálogo / vitrine | Loja que vende produto | Produtos organizados com chamada pro WhatsApp/DM |
 | Landing page | Campanha, lançamento, captação | Uma página focada em uma ação só |
-| Sistema sob medida | Quem precisa de painel, agenda, CRM | Como a Ágile: login, dados, automação |
+| Sistema sob medida | Quem precisa de painel, agenda, CRM | Como a Ágile by Web Wild: login, dados, automação |
 
 Detalhes em [docs/servicos.md](docs/servicos.md) e o passo a passo em [docs/processo.md](docs/processo.md).
 
