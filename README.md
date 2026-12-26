@@ -16,7 +16,7 @@
 
 ## Quem sou eu e por que a Web Wild existe
 
-Eu sou o **Walysson Lima**, de Fortaleza/CE e Caxias/MA, estudante de Engenharia de IA & Química e programador. Criei a Web Wild porque vi o mesmo problema se repetir: negócio bom, com cliente todo dia no Instagram, mas sem um lugar próprio na internet. Se o algoritmo muda ou a conta cai, o negócio some junto.
+Eu sou o **Walysson Lima**, de Caxias/MA, estudante de Engenharia de IA & Química e programador. Criei a Web Wild porque vi o mesmo problema se repetir: negócio bom, com cliente todo dia no Instagram, mas sem um lugar próprio na internet. Se o algoritmo muda ou a conta cai, o negócio some junto.
 
 A Web Wild resolve isso do jeito simples: um site seu, rápido, que abre bem no celular de qualquer cliente, mostra o que você vende, quanto custa e coloca o botão de chamar na frente dele. Sem mensalidade de plataforma, sem template genérico igual ao do concorrente.
 
@@ -115,7 +115,7 @@ Qualquer hospedagem Apache/PHP comum ou estática serve: suba os arquivos pra ra
 
 ## Autor
 
-**Walysson Lima** — Engenharia de IA & Química · Fortaleza/CE e Caxias/MA
+**Walysson Lima** — Engenharia de IA & Química · Caxias/MA
 GitHub [@waissow](https://github.com/waissow) · Instagram [@webwild.com.br](https://instagram.com/webwild.com.br) · Orçamento: https://ig.me/m/webwild.com.br
 
 ## Licença
