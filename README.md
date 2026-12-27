@@ -121,3 +121,20 @@ GitHub [@waissow](https://github.com/waissow) · Instagram [@webwild.com.br](htt
 ## Licença
 
 MIT — veja [LICENSE](LICENSE). A marca, o nome Web Wild e as imagens comerciais continuam sendo da Web Wild.
+
+
+---
+
+## A união: Web Wild + Ágile + W3D
+
+A Web Wild é a casa que **cria** — e os produtos dela trabalham juntos:
+
+| Produto | Papel | Onde vive |
+|---|---|---|
+| **Web Wild** | **Cria** — sites e sistemas para negócios locais | [webwild.com.br](https://webwild.com.br) · este repositório |
+| **Ágile by Web Wild** | **Opera** — agendamento + CRM para lojas de veículos | [nexcrm.cloud](https://nexcrm.cloud) · [github.com/waissow/agile](https://github.com/waissow/agile) |
+| **W3D by Web Wild** | **Pensa junto** — a IA própria da Web Wild (beta, produto final) | [github.com/waissow/w3d](https://github.com/waissow/w3d) |
+
+O cliente descobre o negócio pelo site da **Web Wild**, agenda e é atendido pela **Ágile**, e o dono decide melhor com a **W3D**. Três produtos, uma assinatura.
+
+**Web Wild cria. Ágile opera. W3D pensa junto.**
