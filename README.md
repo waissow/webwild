@@ -7,7 +7,7 @@
 Eu reconstruí toda a parte externa da Web Wild em React: a home, o hero fluido, a roda de projetos, o Ambiente Dev e a página da MCP. Eu compilo cada página em bundle próprio, sem CDN, e deixo o PHP só como casca das rotas e como sistema por trás. Eu fiz assim porque eu quero animação bonita de verdade, sem travar no celular.
 
 [![Site](https://img.shields.io/badge/webwild.com.br-no_ar-7c3aed?style=for-the-badge&labelColor=0d0d13)](https://webwild.com.br)
-[![React](https://img.shields.io/badge/React-18-61dafb?style=for-the-badge&labelColor=0d0d13)](https://react.dev)
+[![React](https://img.shields.io/badge/React-18-f59e0b?style=for-the-badge&labelColor=0d0d13)](https://react.dev)
 [![MCP](https://img.shields.io/badge/MCP-mcp.webwild.com.br-a855f7?style=for-the-badge&labelColor=0d0d13)](https://webwild.com.br/mcp)
 [![Instagram](https://img.shields.io/badge/@webwild.com.br-Instagram-a855f7?style=for-the-badge&labelColor=0d0d13)](https://instagram.com/webwild.com.br)
 
