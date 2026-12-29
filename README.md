@@ -49,4 +49,4 @@ Eu penso a Web Wild como um organismo vivo: cada parte conversa com a outra.
 - **MCP da Web Wild** — eu coloquei a Web Wild dentro da sua IA: [webwild.com.br/mcp](https://webwild.com.br/mcp)
 - **Ambiente Dev** — eu deixei só o que eu utilizo: [webwild.com.br/ambiente-dev](https://webwild.com.br/ambiente-dev)
 
-<sub>Web Wild · Caxias/MA · eu atendo todo o Brasil · identidade: preto, fluido roxo e rosa, Montserrat Thin nos títulos, logo W</sub>
+<sub>Web Wild · Caxias/MA · eu atendo todo o Brasil · identidade: preto, fluido roxo e rosa, Montserrat Thin nos títulos, logo real do Instagram</sub>
