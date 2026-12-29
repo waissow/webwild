@@ -4,7 +4,7 @@
 
 **Eu fiz o site inteiro em React.**
 
-Eu reconstruí toda a parte externa da Web Wild em React: a home, o hero fluido, a roda de projetos, o Ambiente Dev e a página da MCP. Eu compilo cada página em bundle próprio, sem CDN, e deixo o PHP só como casca das rotas e como sistema por trás. Eu fiz assim porque eu quero animação bonita de verdade, sem travar no celular.
+Eu reconstruí toda a parte externa da Web Wild em React: a home preto e branco, a roda de projetos, o Ambiente Dev e a página da MCP. Eu compilo cada página em bundle próprio, sem CDN, e deixo o PHP só como casca das rotas e como sistema por trás. Eu fiz assim porque eu quero animação bonita de verdade, sem travar no celular.
 
 [![Site](https://img.shields.io/badge/webwild.com.br-no_ar-ffffff?style=for-the-badge&labelColor=0b0b0c)](https://webwild.com.br)
 [![React](https://img.shields.io/badge/React-18-ffffff?style=for-the-badge&labelColor=0b0b0c)](https://react.dev)
@@ -15,7 +15,7 @@ Eu reconstruí toda a parte externa da Web Wild em React: a home, o hero fluido,
 
 Eu uso React 18 com `react-dom`, compilado com esbuild. Eu monto um bundle por página — `home.js`, `ambiente-dev.js`, `mcp-page.js` — e eu sirvo o conteúdo pronto no HTML antes do JavaScript assumir, pra página nunca abrir vazia no celular.
 
-- **Hero fluido** — eu desenhei um cartão arredondado com fluido marmorizado animado em canvas, pill "Funciona com", título em Geist e botão com seta. Eu pauso a animação fora da tela e eu respeito quem prefere menos movimento.
+- **Home preto e branco** — home preto e branco, sem cartão saturado, com muito respiro, pill "Funciona com", título em Geist e botão com seta. Eu pauso a animação fora da tela e eu respeito quem prefere menos movimento.
 - **Roda de projetos** — eu fiz uma roda em React com as capas dos sites que eu construí: ela abre em tambor na rolagem, gira com arraste, toque e setas, e eu deixo a lista do lado pra ir direto a cada projeto.
 - **Ambiente Dev** — eu reuni 55 repositórios que eu utilizo, cada um com capa, "para que serve" e explicação que eu escrevi, mais 6 elementos com demonstração animada. Eu fiz busca, filtro e copiar prompt em React.
 - **MCP** — eu criei a MCP da Web Wild e eu sirvo ela em `mcp.webwild.com.br/mcp`, com página própria em [webwild.com.br/mcp](https://webwild.com.br/mcp). Eu deixo conectar em um minuto no Claude, Codex, Cursor, VS Code, Antigravity, Devin e Lovable.
