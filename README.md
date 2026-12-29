@@ -1,4 +1,4 @@
-<p align="center"><img src="banner-webwild.jpg" alt="Web Wild — eu construo o site da sua loja" width="100%"></p>
+<p align="center"><img src="banner-webwild.png" alt="Web Wild — eu construo o site da sua loja" width="100%"></p>
 
 # Web Wild
 
